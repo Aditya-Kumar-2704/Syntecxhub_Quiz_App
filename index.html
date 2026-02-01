@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuizNwin | E-Learning Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo" onclick="showHome()">QuizNwin</div>
+
+  <!-- Hamburger -->
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+  <nav id="navMenu">
+    <button onclick="showHome()">Home</button>
+    <button onclick="showCourses()">Courses</button>
+    <button onclick="showAbout()">About</button>
+    <button onclick="showContact()">Contact</button>
+    <button class="outline" onclick="showAdmin()">Instructor</button>
+  </nav>
+</header>
+
+
+<main id="app"></main>
+
+<script src="script.js"></script>
+</body>
+</html>
